@@ -78,6 +78,12 @@ Pretendo adicionar mais funcionalidades, comandos e ferramentas para meu projeto
 - Auxiliadora e Coadjuvante: Julia Nogueira
 - Usuários: Vocês, que também são integrantes do projeto!
 
+## Como usar
+- 1. Instale o VS Code
+  2. Instale as bibliotecas utilizadas e o Python
+  3. Instale o Discord
+  4. Abra o código do projeto com o VS Code
+
 ## Obrigado por instalarem e utilizarem um dos meus projetos :D
 
 
